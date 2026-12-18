@@ -186,11 +186,11 @@
   }
   .roblox-cta:hover { filter: brightness(1.12); }
   .roblox-cta:active { transform: translateY(3px); box-shadow: 0 1px 0 #070c18; }
-  .roblox-cta .cta-emoji { font-size: 22px; line-height: 1; }
-  .roblox-cta .cta-label { display: flex; flex-direction: column; gap: 2px; line-height: 1.15; text-align: left; }
-  .roblox-cta .cta-label strong { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
-  .roblox-cta .cta-label small { font-size: 11px; color: #b9c8ea; }
-  .roblox-cta .cta-arrow { margin-left: auto; color: #ffd644; font-size: 18px; font-weight: 700; }
+  .roblox-cta .cta-emoji { font-size: 22px; line-height: 1; flex-shrink: 0; }
+  .roblox-cta .cta-label { display: flex; flex-direction: column; gap: 2px; line-height: 1.15; text-align: left; min-width: 0; flex: 1; }
+  .roblox-cta .cta-label strong { font-size: 14px; font-weight: 700; letter-spacing: -0.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .roblox-cta .cta-label small { font-size: 10.5px; color: #b9c8ea; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .roblox-cta .cta-arrow { margin-left: auto; color: #ffd644; font-size: 18px; font-weight: 700; flex-shrink: 0; }
 
   /* 3타석 종합 결과 화면 */
   .result-overlay {
@@ -293,7 +293,7 @@
         <span class="cta-emoji">🎮</span>
         <span class="cta-label">
           <strong>로블록스 본게임 플레이</strong>
-          <small>골목의 한판 — 자치기 🪁 · 무료</small>
+          <small>3D 자치기 본게임 · 무료</small>
         </span>
         <span class="cta-arrow">→</span>
       </a>
